@@ -1,0 +1,7 @@
+system,model_liq_C,dsc_onset_C,dsc_peak_C,dsc_end_C,dsc_Tmax,dsc_npoints
+Solar salt,223.4,223.5,229.8,242.8,250.8,200
+LiNaKNO3,191.0,128.0,131.9,142.9,198.9,148
+NaKCsNO3,229.2,147.2,151.9,161.9,198.9,148
+NaKCaNO3,201.2,55.5,137.9,143.9,199.9,149
+LiNaKCsNO3,183.1,97.0,102.9,113.9,198.9,148
+LiNaKCsCaNO3,214.9,77.1,88.9,156.9,199.9,149

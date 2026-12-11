@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "IntelliSalt: physics-structured prediction of molten-salt thermophysical properties and uncertainty-screened candidate mixtures"
+authors:
+  - family-names: Mishra
+    given-names: Pankaj
+    affiliation: "K. J. Somaiya School of Engineering, Somaiya Vidyavihar University"
+  - family-names: Okuhara
+    given-names: Shun
+    affiliation: "Mie University"
+  - family-names: Gandhre
+    given-names: Pranjal
+    affiliation: "K. J. Somaiya School of Engineering, Somaiya Vidyavihar University"
+  - family-names: Muhmood
+    given-names: Luckman
+    affiliation: "K. J. Somaiya School of Engineering, Somaiya Vidyavihar University"
+message: "If you use this software, please cite the paper (to be added) and NIST SRD 27."
+repository-code: "https://github.com/PanksMish/IntelliSalt"
+license: MIT

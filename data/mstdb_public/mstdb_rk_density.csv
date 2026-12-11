@@ -1,0 +1,16 @@
+salt1,salt2,A0,B0,A1,B1,model,units,source
+KCl,NaCl,-0.03013,-1.21e-05,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+KCl,MgCl2,0.3931,-0.000492,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+KCl,KF,0.08214,-7.36e-05,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+KCl,ZrF4,-1.906,0.000693,2.227,-0.001029,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+KF,LiF,-0.05708,2.9e-05,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+KF,ZrF4,-1.774,0.000579,0.9944,-0.000261,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+LiCl,KCl,0.0768,-8.5e-05,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+LiF,BeF2,-0.2616,7.53e-05,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+LiF,ZrF4,-1.272,-0.000487,0.7348,0.000231,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+NaCl,NaF,-0.117,1.77e-05,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+NaCl,ZrF4,-1.0393,0.000357,-0.04282,0.000184,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+NaF,KF,-0.6499,0.000297,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+NaF,LiF,0.005952,-5.25e-05,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+NaF,ZrF4,-1.2952,0.00031,-0.4568,0.000665,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
+NaF,BeF2,0.009154,-0.000106,0,0,rho_excess=sum_{i<j} xi xj (L0+L1(xi-xj)); Lk=Ak+Bk*T,g/cm3; g/cm3/K,ORNL/TM-2025/4159 Tab.3 / v3.1 Tab.1
